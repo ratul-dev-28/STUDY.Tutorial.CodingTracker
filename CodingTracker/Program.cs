@@ -1,10 +1,6 @@
-﻿Console.WriteLine("Hello, World!");
-Console.WriteLine("Hello, CSharp!");
-Console.WriteLine("Hello, Github!");
+﻿Greet();
 
-GreetMethod();
-
-static void GreetMethod()
+void Greet()
 {
-    Console.WriteLine("Hello from the GreetMethod!");
+    Console.WriteLine("Hello, welcome to the Coding Tracker!");
 }
